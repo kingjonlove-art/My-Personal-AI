@@ -370,7 +370,7 @@ if (SpeechRecognition) {
   recognition.interimResults = false;
   recognition.onresult = event => {
     input.value = event.results[0][0].transcript;
-    sendMessage();
+    sendMessage(); Gemini ai <🎁>#$
   };
   recognition.onerror = () => { micBtn.textContent = "🎙 MIC ON"; };
   recognition.onend = () => { micBtn.textContent = "🎙 MIC ON"; };

@@ -19,7 +19,7 @@ body {
     url("https://raw.githubusercontent.com/kingjonlove-art/My-Personal-AI/main/1793688325613.jpg");
   background-position:center center;
   background-repeat:no-repeat;
-  background-size:cover;move size;Ato route 
+  background-size:cover;
   background-attachment:fixed;
   padding:10px;
   overflow-x:hidden;
@@ -370,7 +370,7 @@ if (SpeechRecognition) {
   recognition.interimResults = false;
   recognition.onresult = event => {
     input.value = event.results[0][0].transcript;
-    sendMessage(); Gemini ai <🎁>#$
+    sendMessage();
   };
   recognition.onerror = () => { micBtn.textContent = "🎙 MIC ON"; };
   recognition.onend = () => { micBtn.textContent = "🎙 MIC ON"; };

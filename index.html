@@ -372,19 +372,16 @@ if (SpeechRecognition) {
     input.value = event.results[0][0].transcript;
     sendMessage();
   };
-  recognition.onerror = () => { micBtn.textContent = "🎙 MIC ON"; };
-  recognition.onend = () => { micBtn.textContent = "🎙 MIC ON"; };
-  micBtn.addEventListener("click", () => {
-    try {
-      micBtn.textContent = "🎙 MIC OFF";
-      recognition.start();
-    } catch (error) {
-      micBtn.textContent = "🎙 MIC ON";
-    }
-  });
+   recognition.onerror = () =>( micBtn.textContent = " MIC ON recognition.onend = () =>f micBtn. textContent = "( MIC ON";micBtn.addEventListener("click", ()=>8
+try {
+micBtn.textContent = "唐 MIC OFF";recognition.start();
+}catch (error)f
+micBtn. textContent = "Q MIC ON";
+})；
 } else {
-  micBtn.addEventListener("click", () => {
-    addMessage("Notice", "Voice input is not supported in this browser. Please use Google Chrome.", "bot-name");
+micBtn.addEventlistener("click", ()=>{
+addMessage("Notice", "Voice input is not supported in this
+1);
   });
 </script>
 </body>
